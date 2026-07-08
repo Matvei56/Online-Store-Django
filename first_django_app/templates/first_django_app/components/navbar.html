@@ -1,0 +1,56 @@
+{% load static %}
+{% load custom_filters %}
+<header class="navbar">
+    <div class="navbar__inner" style="display: flex; align-items: center;  ">
+        <div style=" width: 100%; height: 80%; display: flex; align-items: center; gap: 12px;">
+            <button class="navbar__btn" title="Menu">
+                <img src="{% static 'first_django_app/images/button-circle-round-menu-svgrepo-com.svg' %}"
+                     alt="Menu"
+                     width="30"
+                     height="30">
+            </button>
+
+
+            <a href="#" class="navbar__logo">SHOP</a>
+            <button class="catalog-btn navbar__btn" title="catalog"
+                    style="border: 1.5px solid rgba(255, 255, 255, 0.6);border-radius: 8px;">
+                <div style="display: flex;margin: 1.5px">
+                    <img src="{% static 'first_django_app/images/catalog.svg' %}"
+                         alt="Catalog"
+                         width="24"
+                         height="24"
+                         style="margin-right: 7px; margin-left: 5px;">
+                    <div style="display: flex;align-items: center;">
+                        <span class="label" style="color: white">Каталог</span>
+                    </div>
+                </div>
+
+
+            </button>
+            <div class="search-box">
+                <input type="text" class="search-input" placeholder="Поиск товаров...">
+                <button class="search-btn">Знайти</button>
+            </div>
+            <div style="margin-left: auto;display: flex; align-items: center; gap: 12px;">
+                <button class="navbar__btn" title="account">
+                    <img src="{% static 'first_django_app/images/man.svg' %}"
+                         alt="Menu"
+                         width="30"
+                         height="30">
+                </button>
+                <button class="navbar__btn" title="list">
+                    <img src="{% static 'first_django_app/images/2.svg' %}"
+                         alt="Menu"
+                         width="30"
+                         height="30">
+                </button>
+                <button class="navbar__btn" title="bag">
+                    <img src="{% static 'first_django_app/images/basket.svg' %}"
+                         alt="Menu"
+                         width="30"
+                         height="30">
+                </button>
+            </div>
+        </div>
+    </div>
+</header>

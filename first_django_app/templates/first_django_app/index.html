@@ -1,0 +1,244 @@
+{% extends 'first_django_app/components/base.html' %}
+{% load static %}
+{% load custom_filters %}
+{% block title %}Главная{% endblock %}
+
+{% block content %}
+
+
+    <div style="display: flex">
+        <div style="width: 20%;display: flex; flex-direction: column; padding: 15px;">
+            <button class="categories__btn" title="catalog">
+                <div style="display: flex;margin: 1.5px">
+                    <img src="{% static 'first_django_app/images/laptop.svg' %}"
+                         alt="laptop"
+                         width="24"
+                         height="24"
+                         style="margin-right: 7px; margin-left: 5px;">
+                    <div style="display: flex;align-items: center;">
+                        <span class="label categories__btn__label">Ноутбуки і комп’ютери</span>
+                    </div>
+                </div>
+            </button>
+            <button class="categories__btn" title="catalog">
+                <div style="display: flex;margin: 1.5px">
+                    <img src="{% static 'first_django_app/images/smartphone.svg' %}"
+                         alt="Smartphone"
+                         width="24"
+                         height="24"
+                         style="margin-right: 7px; margin-left: 5px;">
+                    <div style="display: flex;align-items: center;">
+                        <span class="label">Смартфони, ТВ і електроніка</span>
+                    </div>
+                </div>
+            </button>
+            <button class="categories__btn" title="catalog">
+                <div style="display: flex;margin: 1.5px">
+                    <img src="{% static 'first_django_app/images/gamepad.svg' %}"
+                         alt="laptop"
+                         width="24"
+                         height="24"
+                         style="margin-right: 7px; margin-left: 5px;">
+                    <div style="display: flex;align-items: center;">
+                        <span class="label">Товари для геймерів</span>
+                    </div>
+                </div>
+            </button>
+            <button class="categories__btn" title="catalog">
+                <div style="display: flex;margin: 1.5px">
+                    <img src="{% static 'first_django_app/images/wash.svg' %}"
+                         alt="laptop"
+                         width="24"
+                         height="24"
+                         style="margin-right: 7px; margin-left: 5px;">
+                    <div style="display: flex;align-items: center;">
+                        <span class="label"> Побутова техніка </span>
+                    </div>
+                </div>
+            </button>
+            <button class="categories__btn" title="catalog">
+                <div style="display: flex;margin: 1.5px">
+                    <img src="{% static 'first_django_app/images/chair.svg' %}"
+                         alt="laptop"
+                         width="24"
+                         height="24"
+                         style="margin-right: 7px; margin-left: 5px;">
+                    <div style="display: flex;align-items: center;">
+                        <span class="label"> Товари для дому </span>
+                    </div>
+                </div>
+            </button>
+            <button class="categories__btn" title="catalog">
+                <div style="display: flex;margin: 1.5px">
+                    <img src="{% static 'first_django_app/images/laptop.svg' %}"
+                         alt="laptop"
+                         width="24"
+                         height="24"
+                         style="margin-right: 7px; margin-left: 5px;">
+                    <div style="display: flex;align-items: center;">
+                        <span class="label">Ноутбуки і комп’ютери</span>
+                    </div>
+                </div>
+            </button>
+            <button class="categories__btn" title="catalog">
+                <div style="display: flex;margin: 1.5px">
+                    <img src="{% static 'first_django_app/images/laptop.svg' %}"
+                         alt="laptop"
+                         width="24"
+                         height="24"
+                         style="margin-right: 7px; margin-left: 5px;">
+                    <div style="display: flex;align-items: center;">
+                        <span class="label">Ноутбуки і комп’ютери</span>
+                    </div>
+                </div>
+            </button>
+            <button class="categories__btn" title="catalog">
+                <div style="display: flex;margin: 1.5px">
+                    <img src="{% static 'first_django_app/images/laptop.svg' %}"
+                         alt="laptop"
+                         width="24"
+                         height="24"
+                         style="margin-right: 7px; margin-left: 5px;">
+                    <div style="display: flex;align-items: center;">
+                        <span class="label">Ноутбуки і комп’ютери</span>
+                    </div>
+                </div>
+            </button>
+            <button class="categories__btn" title="catalog">
+                <div style="display: flex;margin: 1.5px">
+                    <img src="{% static 'first_django_app/images/laptop.svg' %}"
+                         alt="laptop"
+                         width="24"
+                         height="24"
+                         style="margin-right: 7px; margin-left: 5px;">
+                    <div style="display: flex;align-items: center;">
+                        <span class="label">Ноутбуки і комп’ютери</span>
+                    </div>
+                </div>
+            </button>
+            <button class="categories__btn" title="catalog">
+                <div style="display: flex;margin: 1.5px">
+                    <img src="{% static 'first_django_app/images/laptop.svg' %}"
+                         alt="laptop"
+                         width="24"
+                         height="24"
+                         style="margin-right: 7px; margin-left: 5px;">
+                    <div style="display: flex;align-items: center;">
+                        <span class="label">Ноутбуки і комп’ютери</span>
+                    </div>
+                </div>
+            </button>
+            <button class="categories__btn" title="catalog">
+                <div style="display: flex;margin: 1.5px">
+                    <img src="{% static 'first_django_app/images/laptop.svg' %}"
+                         alt="laptop"
+                         width="24"
+                         height="24"
+                         style="margin-right: 7px; margin-left: 5px;">
+                    <div style="display: flex;align-items: center;">
+                        <span class="label">Ноутбуки і комп’ютери</span>
+                    </div>
+                </div>
+            </button>
+            <button class="categories__btn" title="catalog">
+                <div style="display: flex;margin: 1.5px">
+                    <img src="{% static 'first_django_app/images/laptop.svg' %}"
+                         alt="laptop"
+                         width="24"
+                         height="24"
+                         style="margin-right: 7px; margin-left: 5px;">
+                    <div style="display: flex;align-items: center;">
+                        <span class="label">Ноутбуки і комп’ютери</span>
+                    </div>
+                </div>
+            </button>
+        </div>
+        <div style="width: 80%">
+            <img src="{% static 'first_django_app/images/baner.png' %}" alt="baner"
+                 style="margin-right: 7px; margin-left: 5px;width: 1118px; height: auto;">
+            <div class="products-grid">
+                {% for product in products %}
+
+                <div class="product-card"
+                     onclick="window.location='{% url 'product' id=product.id slug=product.slug %}'">
+                    <div class="product-card__img">
+                        {% if product.image %}
+                        <img width="135"
+                             height="auto" src="{{ product.image.url }}" alt="{{ product.name }}">
+                        {% else %}
+                        <span class="product-card__code">{{ product.code }}</span>
+                        {% endif %}
+                    </div>
+                    <div class="product-card__body">
+                        <p class="product-card__name">{{ product.name }}</p>
+                        <div style="display: flex; align-items: flex-end;">
+                            <div class="product-card__rating">
+                                {% for i in "12345" %}
+                                {% if forloop.counter <= product.rating %}
+                                <span class="star filled product-card__rating">★</span>
+                                {% else %}
+                                <span class="star product-card__rating">★</span>
+                                {% endif %}
+                                {% endfor %}
+                            </div>
+                            <img src="{% static 'first_django_app/images/comment.svg' %}"
+                                 alt="comment"
+                                 width="17"
+                                 height="17"
+                                 style="margin-left: 10px;"
+                                 class="meta-icon">
+                            <span class="meta-text"
+                                  style="font-size: 0.8rem;">{{ product.number_of_comments }}</span>
+                        </div>
+                        <!--                        <p class="product-card__salesman">{{ product.salesman }}</p>-->
+                        <div class="product-card__footer">
+
+                            <div style="display: flex; flex-direction: column;">
+                                {% if product.is_discounted %}
+                                <span class="price-old">{{ product.price|space_format }} ₴</span>
+
+                                <span class="price-new">{{ product.discounted_price|space_format }} ₴</span>
+                                {% else %}
+                                <span class="product-card__price">{{ product.price|space_format }} ₴</span>
+                                {% endif %}
+                            </div>
+                            <div class="basket-icon">
+
+
+                                <img src="{% static 'first_django_app/images/basket.svg' %}"
+                                     alt="basket"
+                                     width="25"
+                                     height="25"
+
+                                     style="filter: invert(40%) sepia(80%) saturate(400%) hue-rotate(80deg) brightness(0.8);">
+
+
+                            </div>
+                        </div>
+                        {% if product.is_free_smart_delivery %}
+                        <div class="div-free-delivery">
+                            <span class="free-delivery">Безкоштовна доставка</span>
+                            <img src="{% static 'first_django_app/images/smart.png' %}"
+                                 alt="comment" width="auto" height="30"/>
+                        </div>
+                        {% endif %}
+                        {% if product.is_promotional_merchandise %}
+                        <div class="div-promotional_merchandise">
+                            <span class="promotional_merchandise">Реклама</span>
+                            <img src="{% static 'first_django_app/images/information-svgrepo-com.svg' %}"
+                                 alt="promotional_merchandise" width="auto" height="16"/>
+                        </div>
+                        {% endif %}
+                    </div>
+                </div>
+                {% endfor %}
+
+            </div>
+        </div>
+    </div>
+
+{% endblock %}
+
+
+
+
